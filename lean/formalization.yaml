@@ -72,3 +72,21 @@ packages:
         symbol: MonetaryInvariants.merkle_binding_soundness
         statement_def: MonetaryInvariants.MerkleBindingSoundnessStmt
         status: verified
+  - name: mersenne31
+    path: lean/mersenne31
+    description: "Mersenne31 (p = 2^31 - 1) field arithmetic: add/sub/mul closure, commutativity, associativity, distributivity, and fast bit-shift reduction equivalence to Nat.mod."
+    sparse_checkout_paths:
+      - lean/mersenne31
+    theorems:
+      - id: mersenne31_add_assoc
+        symbol: Mersenne31.add_assoc
+        status: verified
+      - id: mersenne31_mul_assoc
+        symbol: Mersenne31.mul_assoc
+        status: verified
+      - id: mersenne31_mul_add_distrib
+        symbol: Mersenne31.mul_add_distrib
+        status: verified
+      - id: mersenne31_fast_reduce_mod_eq
+        symbol: Mersenne31.fastReduceMod_eq
+        status: verified
