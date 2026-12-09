@@ -1,0 +1,9 @@
+[package]
+name = "pq-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Clean-room zero-dependency benchmark harness for hash-based post-quantum signatures (WOTS+, XMSS-style Merkle OTS) for RFC-003"
+
+[dependencies]
